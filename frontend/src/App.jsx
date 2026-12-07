@@ -1,21 +1,19 @@
-import Login from "./components/Login"
-import {BrowserRouter,Routes,Route} from 'react-router-dom'
+import { BrowserRouter,Routes,Route } from "react-router-dom"
+import Home from "./components/Home"
 import Navbar from "./components/Navbar"
+import Login from "./components/Login"
 import Register from "./components/Register"
 
 function App() {
   return (
-   <BrowserRouter>
-   <div className="row">
-      <Navbar/>
-    </div>
-   <Routes>
-    <Route path="/register" element={<Register/>}/>
-    <Route path="/login" element={<Login/>}/>
-   </Routes>
-   </BrowserRouter>
-    
-    
+    <BrowserRouter>
+    <Navbar/>
+    <Routes>
+      <Route path="/" element={<Home/>}/>
+      <Route path="/login" element={<Login/>}/>
+      <Route path="/register" element={<Register/>}/>
+    </Routes>
+    </BrowserRouter>
   )
 }
 
